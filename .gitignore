@@ -1,0 +1,17 @@
+# данные соревнования — НЕ коммитим (20 ГБ + правила п.10.4)
+competition/
+ChatExport_*/
+cache/*
+runs/*
+submissions/*.parquet
+!**/.gitkeep
+
+# окружение / IDE
+.venv/
+.idea/
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+*.cbm
+*.pt
+catboost_info/
